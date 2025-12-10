@@ -1,0 +1,64 @@
+# ======================================
+# FICHIERS SCILAB À IGNORER
+# ======================================
+
+# Fichiers temporaires et de compilation
+*.sci~
+*.cosf
+*.cos
+*.dia
+*.bin
+*.m~             # Backup Matlab/Scilab
+
+# Sessions et historiques
+*.scilab
+*.history
+SCI/.last_options
+
+# Fichiers de données volumineux
+*.mat
+*.dat
+*.csv
+*.txt           # Sauf si tu veux les garder
+*.xls
+*.xlsx
+
+# Fichiers résultats
+resultats/
+output/
+logs/
+
+# ======================================
+# SYSTÈME ET ÉDITEURS
+# ======================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.trash-*
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================================
+# GIT ET AUTRES
+# ======================================
+.git/
+*.tmp
+temp/
+tmp/
+
